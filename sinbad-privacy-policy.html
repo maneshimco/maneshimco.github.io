@@ -17,12 +17,12 @@ a{color:#1a5fb4;overflow-wrap:anywhere}li{margin:.2rem 0}
 <body>
 <h1>Privacy policy: Sinbad &amp; the Rukh</h1>
 <p>Effective date: November 26, 2026</p>
-<p>This privacy policy explains what information the Android game <strong>Sinbad &amp; the Rukh</strong> (the "game") collects, why, who receives it, and the choices you have. The game is made by MCO Studio ("we", "us").</p>
+<p>This privacy policy explains what information the Android game <strong>Sinbad &amp; the Rukh</strong> (the "game") collects, why, who receives it, and the choices you have. The game is made by MCO Studio ("we", "us"), an independent developer. MCO Studio decides what the game collects and is responsible for it (the "data controller", where the law uses that term).</p>
 <p>Contact for any privacy question: <strong><a href="mailto:maneshi.mco@gmail.com">maneshi.mco@gmail.com</a></strong></p>
 <h2>The short version</h2>
 <ul>
 <li>The game has <strong>no account and no sign-in</strong>. We never ask for your name, e-mail address, phone number, contacts, photos, location or microphone.</li>
-<li>The game sends <strong>usage data and crash reports</strong> to Google's Firebase services, so that we can see which levels are too hard and fix crashes. You can turn this off at any time in the game: <strong>Settings &gt; Share usage data</strong>.</li>
+<li>The game sends <strong>usage data and crash reports</strong> to Google's Firebase services, so that we can see which levels are too hard and fix crashes. This is <strong>on when you install the game</strong>. You can turn it off at any time in the game: <strong>Settings &gt; Share usage data</strong>.</li>
 <li><strong>Payments are handled by Google Play.</strong> When you buy something, the game receives a purchase record from Google Play, never your card or payment details. The game sends the purchase token to our own check on Google's servers, which asks Google Play whether the purchase is genuine before the coins are given.</li>
 <li>Your <strong>progress is saved on your phone</strong>, and Android may include it in your phone's own backup to your Google account.</li>
 <li>The game is meant for players aged <strong>13 and over</strong>. It is not directed at children.</li>
@@ -31,11 +31,20 @@ a{color:#1a5fb4;overflow-wrap:anywhere}li{margin:.2rem 0}
 <h3>1.1 Usage data (Google Analytics for Firebase)</h3>
 <p>The game reports <strong>game events</strong> to Google Analytics for Firebase, for example: a level was started or finished (with its result, score, moves left and how many boosters were used), a booster was used, coins were earned or spent, a reward was taken, a shop product was bought (its product name only), and an area task was built. It also reports three settings about the game itself: the version of the game's balance data, how many levels have been won (in ranges, not exact), and whether it is a test build.</p>
 <p>These events contain <strong>no name, no e-mail address and no other information that identifies you directly</strong>.</p>
-<p>Like every app that uses Google Analytics for Firebase, the game also lets Google Analytics collect some information automatically: an <strong>app instance ID</strong> (a random number created for this installation of the game, which Google Analytics uses to count installations) and information about your device (for example its model and Android version). Google Analytics uses your device's <strong>IP address</strong> to estimate a rough location (country, region, city); Google says it discards the raw IP address after use and never links it to the app instance ID, and that it does not log or store the IP addresses of users in the EU, Switzerland and the UK. The game may also let Google Analytics read from Google Play how the game was installed (the "install referrer").</p>
+<p>Like every app that uses Google Analytics for Firebase, the game also lets Google Analytics collect some information automatically:</p>
+<ul>
+<li>an <strong>app instance ID</strong>: a random number created for this installation of the game, which Google Analytics uses to count installations;</li>
+<li>information about your device, for example its model and Android version;</li>
+<li>a few events that Google Analytics records by itself, for example when the game is updated, when its data is cleared, when it is removed from the phone, and when it crashes.</li>
+</ul>
+<p>Google Analytics uses your device's <strong>IP address</strong> to estimate a rough location (country, region, city). Google says it discards the raw IP address after use and never links it to the app instance ID, and that it does not log or store the IP addresses of users in the EU, Switzerland and the UK. The game may also let Google Analytics read from Google Play how the game was installed (the "install referrer").</p>
 <p>The game <strong>does not collect your device's advertising ID</strong>: that collection is switched off in the game, and the game does not hold the permission to read it. Every advertising-related signal of Google Analytics is set to "denied".</p>
+<p>Usage data is sent from the first start of the game, unless you turn it off (section 6).</p>
 <p><strong>Why:</strong> to learn how players move through the levels (for example, which level is too hard), and to tune the game's balance.</p>
 <h3>1.2 Crash reports (Firebase Crashlytics)</h3>
 <p>When the game crashes, or when it detects a serious error, it sends a <strong>crash report</strong> to Firebase Crashlytics. A crash report contains the technical details of the error (where in the game's code it happened), the state of the game and information about the device at that moment, a random <strong>Crashlytics installation ID</strong> and a <strong>Firebase installation ID</strong>, and short notes the game writes about what it was doing (for example, which level was on the screen). It contains no name and no e-mail address.</p>
+<p>So that it can tell how many sessions of the game ran without a crash, Crashlytics also records when a session starts, with a random session ID and basic information about the device (for example its model and Android version).</p>
+<p>Crash reports are sent unless you turn them off with the same switch (section 6).</p>
 <p><strong>Why:</strong> to find and fix crashes and errors.</p>
 <h3>1.3 Remote settings (Firebase Remote Config)</h3>
 <p>When it starts, the game may ask Firebase Remote Config whether new balance settings exist (for example, the number of lives). For this, Firebase uses a random <strong>Firebase installation ID</strong> and receives basic information such as your country code and the version of the Firebase software in the game.</p>
@@ -48,7 +57,7 @@ a{color:#1a5fb4;overflow-wrap:anywhere}li{margin:.2rem 0}
 <p><strong>Why:</strong> to deliver what you bought, exactly once, and to refuse purchases that Google Play does not confirm.</p>
 <h3>1.5 Your saved game and settings (on your phone)</h3>
 <p>The game saves your progress (levels, stars, coins, boosters, built areas, the purchase tokens of section 1.4) and your settings (sound, music, text motion, "Share usage data") <strong>on your phone</strong>, in the game's private storage. We do not receive this save.</p>
-<p>Android's own <strong>Auto Backup</strong> may copy the save and the settings to your Google account's backup, and to a new phone when you move to one, so that your progress is not lost. This backup is kept in a private folder of your Google account's Drive, protected by your Google account, and on Android 9 and newer it is end-to-end encrypted with your phone's PIN, pattern or password. It is managed by Android and Google, not by us, and we cannot read it. You can turn backups off in your phone's settings.</p>
+<p>Android's own <strong>Auto Backup</strong> may copy the save and the settings to your Google account's backup, and to a new phone when you move to one, so that your progress is not lost. This backup is kept in a private folder of your Google account's Drive, protected by your Google account. On Android 9 and newer, when your phone has a screen lock, it is also end-to-end encrypted with your phone's PIN, pattern or password. It is managed by Android and Google, not by us, and we cannot read it. You can turn backups off in your phone's settings.</p>
 <h2>2. What the game does not collect</h2>
 <ul>
 <li>No account, no sign-in, no social login.</li>
@@ -63,20 +72,23 @@ a{color:#1a5fb4;overflow-wrap:anywhere}li{margin:.2rem 0}
 <table>
 <tr><th>Service</th><th>Provided by</th><th>What it receives</th></tr>
 <tr><td>Google Analytics for Firebase</td><td>Google</td><td>Game events, app instance ID, device information (section 1.1)</td></tr>
-<tr><td>Firebase Crashlytics</td><td>Google</td><td>Crash reports (section 1.2)</td></tr>
+<tr><td>Firebase Crashlytics</td><td>Google</td><td>Crash reports and session starts (section 1.2)</td></tr>
 <tr><td>Firebase Remote Config</td><td>Google</td><td>Firebase installation ID, country code (section 1.3)</td></tr>
 <tr><td>Google Play Billing</td><td>Google</td><td>Your purchase and payment (section 1.4)</td></tr>
 <tr><td>Cloud Functions for Firebase (our purchase check)</td><td>Google Cloud</td><td>Product name and purchase token, request log (section 1.4)</td></tr>
 <tr><td>Android Auto Backup</td><td>Google</td><td>Your save and settings, in your own Google account's backup (section 1.5)</td></tr>
 </table>
-<p>For Firebase, Google acts as a <strong>data processor</strong> for us under the Firebase Data Processing and Security Terms. More about how Google handles this information:</p>
+<p>For Firebase, Google acts as a <strong>data processor</strong> for us under the Firebase Data Processing and Security Terms. Google Analytics is a separate Google service with its own terms. More about how Google handles this information:</p>
 <ul>
 <li>Firebase privacy and security: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
 <li>How Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
 <li>Google's privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
 </ul>
 <p>We may disclose information if the law requires it.</p>
-<h2>4. How long the information is kept</h2>
+<h2>4. Where the information is processed</h2>
+<p>The information is processed on Google's servers. Our purchase check runs in Google's European region <code>europe-west1</code>. For the other services, Google may process the information in other countries, including the United States, so it may leave the country where you live.</p>
+<p>Google states that it complies with the EU-U.S. Data Privacy Framework, the UK Extension to it and the Swiss-U.S. Data Privacy Framework. More: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></p>
+<h2>5. How long the information is kept</h2>
 <table>
 <tr><th>Information</th><th>Kept for</th></tr>
 <tr><td>Usage data in Google Analytics</td><td>at most 14 months</td></tr>
@@ -86,22 +98,31 @@ a{color:#1a5fb4;overflow-wrap:anywhere}li{margin:.2rem 0}
 <tr><td>Your save and settings on your phone</td><td>until you delete the game or its data</td></tr>
 <tr><td>Your phone's backup</td><td>as long as your Google account keeps it (see your phone's backup settings)</td></tr>
 </table>
-<h2>5. Your choices</h2>
+<h2>6. Your choices</h2>
 <ul>
-<li><strong>Turn off usage data and crash reports:</strong> in the game, <strong>Settings &gt; Share usage data &gt; Off</strong>. From then on, the game sends no usage events and no crash reports. Data sent before stays until it is deleted after the periods in section 4. You can turn it back on at any time.</li>
+<li><strong>Turn off usage data and crash reports:</strong> in the game, <strong>Settings &gt; Share usage data &gt; Off</strong>. From then on, the game sends no usage events and no crash reports. Data sent before stays until it is deleted after the periods in section 5. You can turn it back on at any time. The switch does not change the remote settings of section 1.3 or the purchase check of section 1.4, which the game needs in order to work.</li>
 <li><strong>Delete your data on your phone:</strong> uninstall the game, or clear its data in your phone's settings (for example Settings &gt; Apps &gt; Sinbad &amp; the Rukh &gt; Storage &gt; Clear data; the names vary by phone). This deletes your progress.</li>
 <li><strong>Phone backup:</strong> you can turn Android's backup off, or delete it, in your phone's settings and in your Google account.</li>
-<li><strong>Questions and requests:</strong> write to <strong><a href="mailto:maneshi.mco@gmail.com">maneshi.mco@gmail.com</a></strong>. The game has no account and the data we receive is not linked to your name, so we usually cannot tell which data is yours. If you send us a request, we will tell you what we can do.</li>
 </ul>
-<h2>6. Security</h2>
+<h2>7. Your rights</h2>
+<p>Depending on where you live, the law may give you rights over information about you. Examples are the GDPR in the European Economic Area, the UK GDPR in the United Kingdom, the KVKK in Türkiye (Turkey) and the privacy laws of some US states. These rights can include:</p>
+<ul>
+<li>to ask whether we hold information about you, and to receive a copy of it;</li>
+<li>to ask us to correct or delete it;</li>
+<li>to object to its use, or to ask us to limit it;</li>
+<li>to complain to the data protection authority of your country.</li>
+</ul>
+<p>To use any of these rights, write to <strong><a href="mailto:maneshi.mco@gmail.com">maneshi.mco@gmail.com</a></strong>. You can stop usage data and crash reports yourself at any time with the switch of section 6.</p>
+<p>The game has no account, and the information we receive is not linked to your name or e-mail address, so we usually cannot tell which information is yours. If you write to us, we will tell you what we can do.</p>
+<h2>8. Security</h2>
 <p>All information the game sends travels over <strong>encrypted connections (HTTPS)</strong>. The purchase check accepts only the product name and the purchase token, and only Google Play can tell it whether a purchase is genuine. Your save stays in the game's private storage on your phone, which other apps cannot read.</p>
-<h2>7. Children</h2>
+<h2>9. Children</h2>
 <p>The game is meant for players aged 13 and over, and it is not directed at children. We do not knowingly collect information from children under 13. If you believe a child under 13 has used the game and you want something deleted, write to <strong><a href="mailto:maneshi.mco@gmail.com">maneshi.mco@gmail.com</a></strong>.</p>
-<h2>8. This website</h2>
+<h2>10. This website</h2>
 <p>This policy is published on GitHub Pages, a service of GitHub, Inc. GitHub says that when you visit a GitHub Pages site, your IP address is logged and stored for security purposes. This site has no cookies, no analytics and no scripts of its own.</p>
-<h2>9. Changes to this policy</h2>
+<h2>11. Changes to this policy</h2>
 <p>When the game starts to collect or send different information, we update this policy before that version of the game is released, and we change the effective date at the top. The newest version is always at this address.</p>
-<h2>10. Contact</h2>
+<h2>12. Contact</h2>
 <p>MCO Studio E-mail: <strong><a href="mailto:maneshi.mco@gmail.com">maneshi.mco@gmail.com</a></strong></p>
 </body>
 </html>
