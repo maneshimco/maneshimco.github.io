@@ -16,20 +16,22 @@ a{color:#1a5fb4;overflow-wrap:anywhere}li{margin:.2rem 0}
 </head>
 <body>
 <h1>Privacy policy: Sinbad &amp; the Rukh</h1>
-<p>Effective date: November 26, 2026</p>
+<p>Effective date: November 27, 2026</p>
 <p>This privacy policy explains what information the Android game <strong>Sinbad &amp; the Rukh</strong> (the "game") collects, why, who receives it, and the choices you have. The game is made by MCO Studio ("we", "us"), an independent developer. MCO Studio decides what the game collects and is responsible for it (the "data controller", where the law uses that term).</p>
 <p>Contact for any privacy question: <strong><a href="mailto:maneshi.mco@gmail.com">maneshi.mco@gmail.com</a></strong></p>
 <h2>The short version</h2>
 <ul>
 <li>The game has <strong>no account and no sign-in</strong>. We never ask for your name, e-mail address, phone number, contacts, photos, location or microphone.</li>
-<li>The game sends <strong>usage data and crash reports</strong> to Google's Firebase services, so that we can see which levels are too hard and fix crashes. This is <strong>on when you install the game</strong>. You can turn it off at any time in the game: <strong>Settings &gt; Share usage data</strong>.</li>
+<li>The game sends <strong>usage data and crash reports</strong> to Google's Firebase services, so that we can see which levels are too hard and fix crashes. You can turn this off at any time in the game: <strong>Settings &gt; Share usage data</strong>.</li>
+<li><strong>In the European Economic Area, the United Kingdom and Switzerland, the game sends no usage data and no crash reports until you agree</strong> in the consent form that the game shows at its first start. You can change your answer at any time: <strong>Settings &gt; Privacy options</strong>. Elsewhere, usage data and crash reports are <strong>on when you install the game</strong>.</li>
+<li>The game shows <strong>ads only when you choose to watch one for a reward</strong>. The ads come from Google AdMob, which uses your device's IP address and advertising ID.</li>
 <li><strong>Payments are handled by Google Play.</strong> When you buy something, the game receives a purchase record from Google Play, never your card or payment details. The game sends the purchase token to our own check on Google's servers, which asks Google Play whether the purchase is genuine before the coins are given.</li>
 <li>Your <strong>progress is saved on your phone</strong>, and Android may include it in your phone's own backup to your Google account.</li>
 <li>The game is meant for players aged <strong>13 and over</strong>. It is not directed at children.</li>
 </ul>
 <h2>1. Information the game collects and why</h2>
 <h3>1.1 Usage data (Google Analytics for Firebase)</h3>
-<p>The game reports <strong>game events</strong> to Google Analytics for Firebase, for example: a level was started or finished (with its result, score, moves left and how many boosters were used), a booster was used, coins were earned or spent, a reward was taken, a shop product was bought (its product name only), and an area task was built. It also reports three settings about the game itself: the version of the game's balance data, how many levels have been won (in ranges, not exact), and whether it is a test build.</p>
+<p>The game reports <strong>game events</strong> to Google Analytics for Firebase, for example: a level was started or finished (with its result, score, moves left and how many boosters were used), a booster was used, coins were earned or spent, a reward was taken (also a reward for watching an ad), a shop product was bought (its product name only), and an area task was built. It also reports three settings about the game itself: the version of the game's balance data, how many levels have been won (in ranges, not exact), and whether it is a test build.</p>
 <p>These events contain <strong>no name, no e-mail address and no other information that identifies you directly</strong>.</p>
 <p>Like every app that uses Google Analytics for Firebase, the game also lets Google Analytics collect some information automatically:</p>
 <ul>
@@ -38,13 +40,17 @@ a{color:#1a5fb4;overflow-wrap:anywhere}li{margin:.2rem 0}
 <li>a few events that Google Analytics records by itself, for example when the game is updated, when its data is cleared, when it is removed from the phone, and when it crashes.</li>
 </ul>
 <p>Google Analytics uses your device's <strong>IP address</strong> to estimate a rough location (country, region, city). Google says it discards the raw IP address after use and never links it to the app instance ID, and that it does not log or store the IP addresses of users in the EU, Switzerland and the UK. The game may also let Google Analytics read from Google Play how the game was installed (the "install referrer").</p>
-<p>The game <strong>does not collect your device's advertising ID</strong>: that collection is switched off in the game, and the game does not hold the permission to read it. Every advertising-related signal of Google Analytics is set to "denied".</p>
-<p>Usage data is sent from the first start of the game, unless you turn it off (section 6).</p>
+<p><strong>Google Analytics in the game does not collect your device's advertising ID</strong>: that collection is switched off in the game, and every advertising-related signal of Google Analytics is set to "denied". Our Google Analytics and our ads account are not linked to each other. (The ads of section 1.6 do use the advertising ID.)</p>
+<p>When usage data is sent:</p>
+<ul>
+<li><strong>In the European Economic Area, the United Kingdom and Switzerland:</strong> only after you agree in the consent form (section 1.7), and only while "Share usage data" is on.</li>
+<li><strong>Elsewhere:</strong> from the first start of the game, as soon as Google's consent service has told the game that no consent form is needed where you are, unless you turn it off (section 6).</li>
+</ul>
 <p><strong>Why:</strong> to learn how players move through the levels (for example, which level is too hard), and to tune the game's balance.</p>
 <h3>1.2 Crash reports (Firebase Crashlytics)</h3>
 <p>When the game crashes, or when it detects a serious error, it sends a <strong>crash report</strong> to Firebase Crashlytics. A crash report contains the technical details of the error (where in the game's code it happened), the state of the game and information about the device at that moment, a random <strong>Crashlytics installation ID</strong> and a <strong>Firebase installation ID</strong>, and short notes the game writes about what it was doing (for example, which level was on the screen). It contains no name and no e-mail address.</p>
 <p>So that it can tell how many sessions of the game ran without a crash, Crashlytics also records when a session starts, with a random session ID and basic information about the device (for example its model and Android version).</p>
-<p>Crash reports are sent unless you turn them off with the same switch (section 6).</p>
+<p>Crash reports follow the same rule as usage data: in the European Economic Area, the United Kingdom and Switzerland they are sent only after you agree in the consent form (section 1.7); elsewhere they are sent unless you turn them off with the "Share usage data" switch (section 6). While crash reports are off, crash information that the game has kept on your phone is deleted and is never sent.</p>
 <p><strong>Why:</strong> to find and fix crashes and errors.</p>
 <h3>1.3 Remote settings (Firebase Remote Config)</h3>
 <p>When it starts, the game may ask Firebase Remote Config whether new balance settings exist (for example, the number of lives). For this, Firebase uses a random <strong>Firebase installation ID</strong> and receives basic information such as your country code and the version of the Firebase software in the game.</p>
@@ -56,16 +62,52 @@ a{color:#1a5fb4;overflow-wrap:anywhere}li{margin:.2rem 0}
 <p>Google's own privacy notice for Google Play and payments applies to the payment itself: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> and <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldt=privacynotice">https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldt=privacynotice</a></p>
 <p><strong>Why:</strong> to deliver what you bought, exactly once, and to refuse purchases that Google Play does not confirm.</p>
 <h3>1.5 Your saved game and settings (on your phone)</h3>
-<p>The game saves your progress (levels, stars, coins, boosters, built areas, the purchase tokens of section 1.4) and your settings (sound, music, text motion, "Share usage data") <strong>on your phone</strong>, in the game's private storage. We do not receive this save.</p>
+<p>The game saves your progress (levels, stars, coins, boosters, built areas, the purchase tokens of section 1.4) and your settings (sound, music, text motion, "Share usage data") <strong>on your phone</strong>, in the game's private storage. We do not receive this save. The game also keeps on your phone the answer you gave in the consent form, and a note that the game has been used in the European Economic Area, the United Kingdom or Switzerland (section 1.7).</p>
 <p>Android's own <strong>Auto Backup</strong> may copy the save and the settings to your Google account's backup, and to a new phone when you move to one, so that your progress is not lost. This backup is kept in a private folder of your Google account's Drive, protected by your Google account. On Android 9 and newer, when your phone has a screen lock, it is also end-to-end encrypted with your phone's PIN, pattern or password. It is managed by Android and Google, not by us, and we cannot read it. You can turn backups off in your phone's settings.</p>
+<h3>1.6 Ads (Google AdMob)</h3>
+<p>The game can show <strong>rewarded video ads</strong>, and only when you choose to watch one for a reward: extra moves, a life, or free coins. There are no other ads: no banners and no ads that start by themselves. You never have to watch an ad to play.</p>
+<p>The ads come from <strong>Google AdMob</strong>. Google's ads software in the game starts only after Google's consent service allows ads to be requested (section 1.7). Google says that this software collects the following, for advertising, analytics and fraud prevention:</p>
+<ul>
+<li>your device's <strong>IP address</strong>, which may be used to estimate the general location of the device;</li>
+<li><strong>identifiers</strong>: your device's <strong>advertising ID</strong>, the app set ID (an ID shared by the apps of one developer on your phone) and, if applicable, other identifiers related to accounts signed in on the device;</li>
+<li><strong>how you use the ad and the game</strong>: for example that the game was opened, taps and video views;</li>
+<li><strong>diagnostic information</strong> about the performance of the game and the ads software, for example app launch time and energy use.</li>
+</ul>
+<p>For the ads, the game holds Android's permission to read the advertising ID, and a permission that lets the ads software read basic information about the phone, such as the type of mobile network. The game holds <strong>no location permission</strong>, and it has switched off the ads software's use of the phone's location and the ads software's own crash reports. The game asks Google to show only ads rated suitable for teenagers ("T") or milder.</p>
+<p><strong>Personalised ads.</strong> Outside the European Economic Area, the United Kingdom and Switzerland, Google may use your advertising ID to show ads based on your interests. In the European Economic Area, the United Kingdom and Switzerland, it depends on your answer in the consent form (section 1.7). You can reset or delete your advertising ID at any time in your phone's settings (Settings &gt; Privacy &gt; Ads, or Settings &gt; Google &gt; Ads; the names vary by phone).</p>
+<p>For the ads, Google and its advertising partners decide themselves how they use the information they receive. More: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> and <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></p>
+<p><strong>Why:</strong> ads let you earn rewards without paying, and they help pay for the game.</p>
+<h3>1.7 The consent form (European Economic Area, United Kingdom, Switzerland)</h3>
+<p>Every time it starts, the game asks <strong>Google's consent service</strong> (the User Messaging Platform) whether a consent form applies where you are. Google decides this. If you are in the European Economic Area, the United Kingdom or Switzerland, the game shows <strong>Google's consent form</strong> at its first start. The form asks for your consent to the use of your personal data by Google, by its advertising partners (the form lists them) and by this game. It has three buttons: <strong>Consent</strong>, <strong>Do not consent</strong> and <strong>Manage options</strong>.</p>
+<p><strong>If you choose "Consent":</strong></p>
+<ul>
+<li>the game sends usage data (section 1.1) and crash reports (section 1.2) from that moment, as long as "Share usage data" is on;</li>
+<li>Google may show personalised ads (section 1.6).</li>
+</ul>
+<p><strong>If you choose "Do not consent", or before you have answered:</strong></p>
+<ul>
+<li>the game sends <strong>no usage data and no crash reports</strong>, and crash information kept on your phone is deleted, not sent;</li>
+<li>the game plays as usual;</li>
+<li>after "Do not consent", you can still choose to watch a rewarded ad. Google then tries to show a <strong>limited ad</strong>. Google says that limited ads disable the collection, sharing and use of personal data for the personalisation of ads, that data such as IP addresses is still used to deliver the ad to the device, and that cookies and local storage may be used only to detect invalid traffic (fraud and abuse). More: <a href="https://support.google.com/admob/answer/10105530">https://support.google.com/admob/answer/10105530</a></li>
+</ul>
+<p><strong>If you choose "Manage options":</strong> the game counts your answer as a yes for usage data and crash reports only if you consent to all three of these purposes: "Store and/or access information on a device", "Measure content performance" and "Develop and improve services". Some advertising partners say they rely on "legitimate interest" for some purposes. "Do not consent" does not switch these off; you can object to them under "Manage options".</p>
+<p><strong>Changing your answer:</strong> in the game, <strong>Settings &gt; Privacy options</strong> opens the form again. This row is shown where the form applies. A change applies at once. Google's form says that your choices expire after 390 days; the form is then shown again.</p>
+<p>Other things to know:</p>
+<ul>
+<li>Once the game has seen that it is used in the European Economic Area, the United Kingdom or Switzerland, it keeps this rule on that phone, also when you travel.</li>
+<li>If you first used the game elsewhere and then open it in one of these countries, it stops sending usage data and crash reports as soon as Google's consent service reports this, a few seconds after the game starts.</li>
+<li>Without an internet connection at the first start, nothing is sent and the form is shown at the next start with a connection.</li>
+<li>The remote settings (section 1.3) and the purchase check (section 1.4) do not depend on the form: the game needs them in order to work.</li>
+<li>The form is Google's and does not link to this policy. This policy is always in the game under <strong>Settings &gt; Privacy policy</strong>.</li>
+<li>Your answer is stored on your phone in the standard format of the advertising industry (the IAB Transparency and Consent Framework), so that Google's ads software can read it.</li>
+</ul>
 <h2>2. What the game does not collect</h2>
 <ul>
 <li>No account, no sign-in, no social login.</li>
 <li>No name, e-mail address, phone number or postal address.</li>
 <li>No precise or approximate location from your phone's location services (the game does not hold any location permission).</li>
 <li>No contacts, photos, files, camera or microphone.</li>
-<li>No advertising ID (see section 1.1).</li>
-<li>We do not sell any information, and we do not share it with anyone except the Google services named in this policy, which process it for us.</li>
+<li>We do not sell your information for money. We share it only with the Google services named in this policy. For the ads of section 1.6, Google and its advertising partners receive the information described there; some laws, for example in some US states, call this use of information for personalised ads a "sale" or "sharing". Section 6 says how you can limit it.</li>
 </ul>
 <h2>3. Who receives the information</h2>
 <p>All of the information described above is received by <strong>Google</strong>, which provides the services the game uses:</p>
@@ -77,8 +119,10 @@ a{color:#1a5fb4;overflow-wrap:anywhere}li{margin:.2rem 0}
 <tr><td>Google Play Billing</td><td>Google</td><td>Your purchase and payment (section 1.4)</td></tr>
 <tr><td>Cloud Functions for Firebase (our purchase check)</td><td>Google Cloud</td><td>Product name and purchase token, request log (section 1.4)</td></tr>
 <tr><td>Android Auto Backup</td><td>Google</td><td>Your save and settings, in your own Google account's backup (section 1.5)</td></tr>
+<tr><td>Google AdMob (rewarded ads)</td><td>Google and its advertising partners</td><td>IP address, advertising ID and other identifiers, ad interactions, diagnostic information (section 1.6)</td></tr>
+<tr><td>Google's consent service (User Messaging Platform)</td><td>Google</td><td>A request at every start that asks whether a consent form applies (like every internet request, it carries your device's IP address). Google provides the form and may receive your answer (section 1.7)</td></tr>
 </table>
-<p>For Firebase, Google acts as a <strong>data processor</strong> for us under the Firebase Data Processing and Security Terms. Google Analytics is a separate Google service with its own terms. More about how Google handles this information:</p>
+<p>For Firebase, Google acts as a <strong>data processor</strong> for us under the Firebase Data Processing and Security Terms. Google Analytics is a separate Google service with its own terms. For the ads, Google and its advertising partners are responsible themselves for what they do with the information they receive. More about how Google handles this information:</p>
 <ul>
 <li>Firebase privacy and security: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
 <li>How Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
@@ -95,13 +139,17 @@ a{color:#1a5fb4;overflow-wrap:anywhere}li{margin:.2rem 0}
 <tr><td>Crash reports in Crashlytics</td><td>90 days</td></tr>
 <tr><td>Request logs of the purchase check</td><td>30 days</td></tr>
 <tr><td>Firebase installation IDs (Remote Config)</td><td>until we ask Google to delete them; Google then removes them within 180 days</td></tr>
+<tr><td>Information collected for ads</td><td>as Google's own policies say: <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></td></tr>
+<tr><td>Your answer in the consent form, on your phone</td><td>until you change it, delete the game or its data, or it expires (390 days)</td></tr>
 <tr><td>Your save and settings on your phone</td><td>until you delete the game or its data</td></tr>
 <tr><td>Your phone's backup</td><td>as long as your Google account keeps it (see your phone's backup settings)</td></tr>
 </table>
 <h2>6. Your choices</h2>
 <ul>
-<li><strong>Turn off usage data and crash reports:</strong> in the game, <strong>Settings &gt; Share usage data &gt; Off</strong>. From then on, the game sends no usage events and no crash reports. Data sent before stays until it is deleted after the periods in section 5. You can turn it back on at any time. The switch does not change the remote settings of section 1.3 or the purchase check of section 1.4, which the game needs in order to work.</li>
-<li><strong>Delete your data on your phone:</strong> uninstall the game, or clear its data in your phone's settings (for example Settings &gt; Apps &gt; Sinbad &amp; the Rukh &gt; Storage &gt; Clear data; the names vary by phone). This deletes your progress.</li>
+<li><strong>Turn off usage data and crash reports:</strong> in the game, <strong>Settings &gt; Share usage data &gt; Off</strong>. From then on, the game sends no usage events and no crash reports. Data sent before stays until it is deleted after the periods in section 5. You can turn it back on at any time. The switch does not change the remote settings of section 1.3, the purchase check of section 1.4, which the game needs in order to work, or the ads of section 1.6.</li>
+<li><strong>Change your answer in the consent form</strong> (European Economic Area, United Kingdom, Switzerland): in the game, <strong>Settings &gt; Privacy options</strong> (section 1.7).</li>
+<li><strong>Ads:</strong> you never have to watch an ad. To limit personalised ads on your phone, reset or delete your advertising ID in your phone's settings (Settings &gt; Privacy &gt; Ads, or Settings &gt; Google &gt; Ads).</li>
+<li><strong>Delete your data on your phone:</strong> uninstall the game, or clear its data in your phone's settings (for example Settings &gt; Apps &gt; Sinbad &amp; the Rukh &gt; Storage &gt; Clear data; the names vary by phone). This deletes your progress and your answer in the consent form.</li>
 <li><strong>Phone backup:</strong> you can turn Android's backup off, or delete it, in your phone's settings and in your Google account.</li>
 </ul>
 <h2>7. Your rights</h2>
@@ -110,7 +158,16 @@ a{color:#1a5fb4;overflow-wrap:anywhere}li{margin:.2rem 0}
 <li>to ask whether we hold information about you, and to receive a copy of it;</li>
 <li>to ask us to correct or delete it;</li>
 <li>to object to its use, or to ask us to limit it;</li>
+<li>to withdraw a consent you gave, at any time (in the game: Settings &gt; Privacy options);</li>
 <li>to complain to the data protection authority of your country.</li>
+</ul>
+<p><strong>The legal grounds we rely on in the European Economic Area, the United Kingdom and Switzerland:</strong></p>
+<ul>
+<li>usage data and crash reports: <strong>your consent</strong>, given in the consent form;</li>
+<li>personalised ads, and storing or reading information on your device for them: <strong>your consent</strong>, given in the consent form to Google and its advertising partners;</li>
+<li>showing a rewarded ad that you ask for, without personalisation: <strong>our legitimate interest</strong> in paying for the game and giving you the reward you chose;</li>
+<li>purchases and the purchase check: <strong>carrying out the purchase you asked for</strong>, and our legitimate interest in refusing false purchases;</li>
+<li>remote settings: <strong>our legitimate interest</strong> in keeping the game working and balanced.</li>
 </ul>
 <p>To use any of these rights, write to <strong><a href="mailto:maneshi.mco@gmail.com">maneshi.mco@gmail.com</a></strong>. You can stop usage data and crash reports yourself at any time with the switch of section 6.</p>
 <p>The game has no account, and the information we receive is not linked to your name or e-mail address, so we usually cannot tell which information is yours. If you write to us, we will tell you what we can do.</p>
